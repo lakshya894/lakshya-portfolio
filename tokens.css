@@ -1,0 +1,8 @@
+:root{
+  --bg:#FBF8F1; --text:#1F1D1A; --muted:#5E5A52;
+  --accent:#1F4E8C; --accent2:#9C2F2F; --fill:#E2DCCF;
+  --serif:Georgia,"Source Serif 4","Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,"IBM Plex Mono",Menlo,monospace;
+  --max:46rem;
+}
