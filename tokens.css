@@ -1,8 +1,13 @@
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
 :root{
   --bg:#FBF8F1; --text:#1F1D1A; --muted:#5E5A52;
   --accent:#1F4E8C; --accent2:#9C2F2F; --fill:#E2DCCF;
-  --serif:Georgia,"Source Serif 4","Times New Roman",serif;
+  --navy:#14325C; --on-navy:#FBF8F1; --on-navy-muted:#C9D3E3; --amber:#D9A441;
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:ui-monospace,"IBM Plex Mono",Menlo,monospace;
-  --max:46rem;
+  --max:46rem; --wide:68rem;
 }
