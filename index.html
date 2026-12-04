@@ -13,7 +13,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#recognition">Recognition</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#projects">Projects</a><a href="#recognition">Recognition</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a href="#ask">Ask</a></nav>
 </div></header>
 <main id="top">
 <div class="wrap">
@@ -89,8 +89,25 @@
 <section id="contact"><h2>Contact</h2>
 <p>The best way to reach me is on <a href="https://www.linkedin.com/in/lakshya-pandey-2ab23517b/">LinkedIn</a>.</p>
 </section>
+<section id="ask"><h2>Ask about my work</h2>
+<p class="meta">An assistant that answers only from what is on this site.</p>
+<div class="chat">
+<div id="log" class="log" role="log" aria-live="polite" aria-label="Conversation"></div>
+<div id="chips" class="chiprow">
+<button type="button" data-q="What is the franchise billing project?">Franchise billing</button>
+<button type="button" data-q="Which projects use AI agents?">AI agents</button>
+<button type="button" data-q="What skills and certifications does Lakshya have?">Skills</button>
+<button type="button" data-q="Which industries do the solutions fit?">Industries</button>
+</div>
+<form id="chatform" class="chatform"><label class="sr" for="q">Your question</label>
+<input id="q" type="text" maxlength="300" autocomplete="off" placeholder="Ask a question, e.g. how does the Billing Agent work?">
+<button class="btn" type="submit">Ask</button></form>
+<p class="meta" id="mode"></p>
+</div></section>
 </div>
 </main>
 <footer><div class="wrap">Interests: travel (Meghalaya), trekking (Kedarnath), football, cricket, quizzing.<br>© Lakshya Pandey</div></footer>
+<script src="knowledge.js"></script>
+<script src="assistant.js"></script>
 </body>
 </html>
