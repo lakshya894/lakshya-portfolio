@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img"><title>Illustration: a chat with a travel agent, a policy check, and a hotel</title><rect width="640" height="240" fill="#E2DCCF"/><rect x="8" y="8" width="624" height="224" fill="none" stroke="#1F1D1A" stroke-width="1"/><rect x="13" y="13" width="614" height="214" fill="none" stroke="#1F1D1A" stroke-width="1"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 Z" fill="#1F1D1A"/></marker></defs>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round">
+<path d="M50 60h150a10 10 0 0 1 10 10v70a10 10 0 0 1-10 10h-90l-30 26v-26H50a10 10 0 0 1-10-10V70a10 10 0 0 1 10-10z"/></g>
+<g stroke="#1F1D1A" stroke-width="3" stroke-linecap="round"><path d="M62 85h110M62 108h130M62 131h80"/></g>
+<path d="M222 120h58" stroke="#1F1D1A" stroke-width="3" marker-end="url(#a)"/>
+<path d="M330 62l46 14v40c0 28-22 46-46 56-24-10-46-28-46-56V76z" transform="translate(0 0)" fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M310 118l16 16 30-34" fill="none" stroke="#9C2F2F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M400 120h58" stroke="#1F1D1A" stroke-width="3" marker-end="url(#a)"/>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round"><rect x="484" y="52" width="110" height="142"/><path d="M474 52h130"/></g>
+<g fill="#1F4E8C"><rect x="498" y="68" width="18" height="18"/><rect x="530" y="68" width="18" height="18"/><rect x="562" y="68" width="18" height="18"/><rect x="498" y="100" width="18" height="18"/><rect x="530" y="100" width="18" height="18"/><rect x="562" y="100" width="18" height="18"/><rect x="498" y="132" width="18" height="18"/><rect x="562" y="132" width="18" height="18"/></g>
+<rect x="527" y="158" width="26" height="36" fill="#9C2F2F"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img"><title>Illustration: store sales systems feeding an invoice that is checked and paid</title><rect width="640" height="240" fill="#E2DCCF"/><rect x="8" y="8" width="624" height="224" fill="none" stroke="#1F1D1A" stroke-width="1"/><rect x="13" y="13" width="614" height="214" fill="none" stroke="#1F1D1A" stroke-width="1"/><defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 Z" fill="#1F1D1A"/></marker></defs>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3"><rect x="42" y="52" width="86" height="44" rx="4"/><rect x="42" y="108" width="86" height="44" rx="4"/><rect x="42" y="164" width="86" height="44" rx="4"/></g>
+<g stroke="#1F1D1A" stroke-width="3" stroke-linecap="round"><path d="M56 74h40M56 130h58M56 186h28"/></g>
+<g stroke="#1F1D1A" stroke-width="3" fill="none"><path d="M136 74l60 46" marker-end="url(#a)"/><path d="M136 130h56" marker-end="url(#a)"/><path d="M136 186l60-46" marker-end="url(#a)"/></g>
+<path d="M208 76v88l58-44z" fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round"/>
+<text x="222" y="126" font-family="Georgia,serif" font-size="22" fill="#1F1D1A">%</text>
+<path d="M276 120h44" stroke="#1F1D1A" stroke-width="3" marker-end="url(#a)"/>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round"><path d="M336 46h118l30 30v118H336z"/><path d="M454 46v30h30"/></g>
+<g stroke="#1F1D1A" stroke-width="3" stroke-linecap="round"><path d="M354 96h92M354 120h110M354 144h70"/></g>
+<path d="M354 176l14 14 30-32" fill="none" stroke="#9C2F2F" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M496 120h34" stroke="#1F1D1A" stroke-width="3" marker-end="url(#a)"/>
+<g stroke="#1F4E8C" stroke-width="3" fill="#FBF8F1"><circle cx="572" cy="120" r="38"/><circle cx="572" cy="120" r="29" fill="none"/></g>
+<text x="572" y="131" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-weight="700" fill="#9C2F2F">$</text>
+</svg>
