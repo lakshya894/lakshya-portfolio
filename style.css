@@ -61,3 +61,4 @@ nav a[aria-current]{box-shadow:inset 0 -3px 0 var(--accent);color:var(--accent)}
 .grid .project .banner{margin-top:0}
 footer a{color:var(--accent)}
 @media (min-width:820px){dl.spec{display:grid;grid-template-columns:14rem 1fr;gap:.25rem 1.5rem}dl.spec dt{margin-top:0;padding-top:.75rem}dl.spec dd{margin:0;padding-top:.75rem}}
+.grid .project ol{padding-left:1.15rem;margin:.5rem 0 0}
