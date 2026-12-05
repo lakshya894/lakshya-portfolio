@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" role="img"><title>Illustration: close steps running in order across ledgers, with a live progress dashboard</title>
+<rect width="640" height="240" fill="#E2DCCF"/><rect x="8" y="8" width="624" height="224" fill="none" stroke="#1F1D1A"/><rect x="13" y="13" width="614" height="214" fill="none" stroke="#1F1D1A"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L7,4 L0,8 Z" fill="#1F1D1A"/></marker></defs>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="3" stroke-linejoin="round"><rect x="36" y="44" width="92" height="52" rx="4"/><rect x="150" y="44" width="92" height="52" rx="4"/><rect x="264" y="44" width="92" height="52" rx="4"/><rect x="378" y="44" width="92" height="52" rx="4"/><rect x="492" y="44" width="112" height="52" rx="4"/></g>
+<g stroke="#1F1D1A" stroke-width="3" fill="none"><path d="M130 70h18" marker-end="url(#a)"/><path d="M244 70h18" marker-end="url(#a)"/><path d="M358 70h18" marker-end="url(#a)"/><path d="M472 70h18" marker-end="url(#a)"/></g>
+<g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1F1D1A" text-anchor="middle"><text x="82" y="74">Account</text><text x="196" y="74">Sweep</text><text x="310" y="74">Exceptions</text><text x="424" y="74">Close</text><text x="548" y="74">Aging report</text></g>
+<g fill="none" stroke="#9C2F2F" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M70 36l7 7 12-14" transform="translate(-4 -6)"/><path d="M184 36l7 7 12-14" transform="translate(-4 -6)"/></g>
+<g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1F1D1A"><text x="36" y="136">Ledger A</text><text x="36" y="168">Ledger B</text><text x="36" y="200">Ledger C</text></g>
+<g fill="#FBF8F1" stroke="#1F4E8C" stroke-width="2"><rect x="118" y="124" width="400" height="16" rx="3"/><rect x="118" y="156" width="400" height="16" rx="3"/><rect x="118" y="188" width="400" height="16" rx="3"/></g>
+<g fill="#1F4E8C"><rect x="118" y="124" width="400" height="16" rx="3"/><rect x="118" y="156" width="290" height="16" rx="3"/><rect x="118" y="188" width="170" height="16" rx="3"/></g>
+<g font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1F1D1A"><text x="530" y="137">100%</text><text x="530" y="169">72%</text><text x="530" y="201">42%</text></g>
+<g transform="translate(588 130)"><rect x="-12" y="4" width="24" height="18" rx="2" fill="#9C2F2F"/><path d="M-7 4v-6a7 7 0 0 1 14 0v6" fill="none" stroke="#9C2F2F" stroke-width="3"/></g>
+</svg>
